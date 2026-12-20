@@ -8,28 +8,28 @@ queue_rules:
 commands_restrictions:
   - command: queue
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: dequeue
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: requeue
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: refresh
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: update
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: rebase
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: squash
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: backport
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
   - command: copy
     conditions:
-      - sender=danusatriyo04-rgb
+      - sender=Danusatyo
